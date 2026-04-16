@@ -1,0 +1,53 @@
+{
+  "name": "Zalando Size Exchange Automator",
+  "description": "An AI-powered system to automate size changes in e-commerce, featuring a smart chatbot, real-time inventory validation, and automated return/order processing.",
+  "version": "4.2.0",
+  "author": "Zalando Logistics Automation",
+  "license": "Apache-2.0",
+  "majorCapabilities": [
+    "AI-Powered Chatbot for Size Exchange",
+    "Real-time Inventory Validation",
+    "Automated Return Label Generation",
+    "Order Tracking and Management",
+    "Analytics Dashboard with Metrics",
+    "Exception Handling and Error Tracking",
+    "Multi-step Exchange Process Visualization"
+  ],
+  "requestFramePermissions": [],
+  "features": {
+    "chatbot": {
+      "enabled": true,
+      "provider": "Google Gemini AI",
+      "language": "Spanish"
+    },
+    "inventory": {
+      "realTimeTracking": true,
+      "stockIndicators": true,
+      "sizeAvailability": true
+    },
+    "orders": {
+      "search": true,
+      "filtering": true,
+      "detailedView": true
+    },
+    "analytics": {
+      "kpiDashboard": true,
+      "categoryBreakdown": true,
+      "successRateTracking": true
+    },
+    "exceptions": [
+      "EX01: Order not found",
+      "EX02: Outside 30-day window",
+      "EX03: Product not in order",
+      "EX04: No stock available",
+      "EX05: Multiple exchanges prevention",
+      "EX06: Same size exchange prevention",
+      "EX07: Product not in inventory"
+    ]
+  },
+  "techStack": {
+    "frontend": ["React 19", "TypeScript", "Tailwind CSS", "Motion", "Lucide React", "Vite"],
+    "backend": ["Express.js", "TypeScript", "CORS"],
+    "ai": ["Google Gemini AI"]
+  }
+}
